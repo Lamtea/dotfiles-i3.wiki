@@ -1,4 +1,6 @@
-# i3-gaps settings
+# i3-gaps
+
+## Settings
 
 - Mod key
   - \<Super\>
@@ -24,7 +26,7 @@
   - Noto Sans CJK JP
   - NotoSans Nerd Font
 
-# Window and workspace navigation
+## Window and workspace navigation
 
 | Key                 | Motion                                                  |
 | ------------------- | ------------------------------------------------------- |
@@ -57,7 +59,7 @@
 | Mod + Ctrl + 1〜8   | Move focused container to workspace                     |
 | Mod + Shift + 1〜8  | Move to workspace with focused container                |
 
-# Resize mode navigation
+## Resize mode navigation
 
 | Key         | Motion                |
 | ----------- | --------------------- |
@@ -66,7 +68,7 @@
 | Mod + Enter | Exit the resize mode  |
 | Mod + ESC   | Exit the resize mode  |
 
-# Gaps mode navigation
+## Gaps mode navigation
 
 | Key             | Motion                     |
 | --------------- | -------------------------- |
@@ -82,14 +84,14 @@
 | Enter           | Exit the gaps mode         |
 | ESC             | Exit the gaps mode         |
 
-# Menu shortcuts
+## Menu shortcuts
 
 | Key     | Motion          |
 | ------- | --------------- |
 | Mod + D | rofi            |
 | Mod + Z | xfce4-appfinder |
 
-# System shortcuts
+## System shortcuts
 
 | Key                    | Motion                                             |
 | ---------------------- | -------------------------------------------------- |
@@ -110,7 +112,7 @@
 | Mod + Ctrl + Print     | Print selection (exec flameshot)                   |
 | Mod + Shift + Ctrl + H | Show this repository (dotfiles-i3)                 |
 
-# Application shortcuts
+## Application shortcuts
 
 | Key               | Motion                                |
 | ----------------- | ------------------------------------- |
