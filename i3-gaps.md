@@ -144,6 +144,7 @@
 | Mod + Shift + F11 | peek                                  |
 | Mod + F12         | libreoffice-calc                      |
 | Mod + Shift + F12 | libreoffice-writer                    |
+| Mod + Alt + A     | android-studio                        |
 | Mod + Alt + C     | google-chrome-stable                  |
 | Mod + Alt + F     | firefox-developer-edition             |
 | Mod + Alt + Z     | firefox-developer-edition(debugger)   |
