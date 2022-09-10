@@ -129,19 +129,19 @@
 | Mod + F4          | cantata                               |
 | Mod + Shift + F4  | spotify                               |
 | Mod + Ctrl + F4   | ncmpcpp                               |
-| Mod + F5          | discord                               |
-| Mod + Shift + F5  | twinux                                |
+| Mod + F5          | alacritty                             |
+| Mod + Shift + F5  | discord                               |
 | Mod + F6          | jdim                                  |
 | Mod + F7          | lutris                                |
 | Mod + Shift + F7  | steam                                 |
 | Mod + F8          | speedcrunch                           |
-| Mod + Shift + F8  | alacritty                             |
+| Mod + Shift + F8  | peek                                  |
 | Mod + F9          | calibre                               |
 | Mod + Shift + F9  | mcomix                                |
 | Mod + F10         | geeqie                                |
 | Mod + Shift + F10 | xsane                                 |
 | Mod + F11         | smplayer                              |
-| Mod + Shift + F11 | peek                                  |
+| Mod + Shift + F11 | vlc                                   |
 | Mod + F12         | libreoffice-calc                      |
 | Mod + Shift + F12 | libreoffice-writer                    |
 | Mod + Alt + A     | android-studio                        |
