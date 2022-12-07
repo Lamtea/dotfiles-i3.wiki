@@ -146,7 +146,7 @@
 | Mod + Shift + F12 | libreoffice-writer                    |
 | Mod + Alt + A     | android-studio                        |
 | Mod + Alt + C     | google-chrome-stable                  |
-| Mod + Alt + D     | google-chrome-stable(debugger)        |
+| Mod + Alt + X     | google-chrome-stable(debugger)        |
 | Mod + Alt + F     | firefox-developer-edition             |
 | Mod + Alt + Z     | firefox-developer-edition(debugger)   |
 | Mod + Alt + V     | visual-studio-code                    |
